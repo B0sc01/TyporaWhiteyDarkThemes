@@ -6,6 +6,14 @@
 
 ---
 
+## 预览 / Screenshots
+
+![Whitey Night Preview 1](screenshots/whitey-night-1.png)
+
+![Whitey Night Preview 2](screenshots/whitey-night-2.png)
+
+---
+
 ## 设计特点 / Highlights
 
 - **保留 Whitey 经典排版**：正文与标题统一采用 `"Vollkorn", Palatino, Times` 衬线字体；`H1`–`H3` 居中对齐，`H2` 下方带有 `100px` 居中装饰短线，`H3` 为斜体；`19px` 基础字号、正文两端对齐、仅保留水平分割线的简洁表格与方形无序列表。
