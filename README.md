@@ -56,6 +56,10 @@
 
 ---
 
-## 📄 License
+## 📄 License & Disclaimer
 
-MIT License. Based on Typora's built-in **Whitey** & **Night** themes and GitHub Dark color conventions.
+- 本项目中个人修改与新增的样式代码采用 [MIT License](LICENSE) 开源。
+- 原内置 **Whitey** 与 **Night** 主题的原始样式版权归 [Typora](https://typora.io/) 及原作者所有，GitHub Dark 配色参考自 GitHub 暗色设计规范。
+- 本项目为非官方二次修改主题，仅供 Typora 用户免费交流与个人使用；如有任何版权问题，请联系删除。
+
+> Custom modifications and additions in this repository are licensed under the [MIT License](LICENSE). Original styling from the built-in **Whitey** and **Night** themes remains the property of [Typora](https://typora.io/) and their respective authors. This is an unofficial community modification shared freely for personal use.
