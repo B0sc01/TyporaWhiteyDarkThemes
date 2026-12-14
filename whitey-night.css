@@ -213,6 +213,16 @@ mark {
 	color: #222;
 }
 
+mark strong,
+mark b,
+mark .md-inline-math svg {
+	color: #222;
+}
+
+mark .md-inline-math script {
+	color: #1a4b7c;
+}
+
 ul {
 	list-style: square;
 	padding-left: 1.2em;
@@ -496,7 +506,7 @@ table tbody+tbody {
 }
 
 .md-inline-math svg {
-	color: #b8bfc6;
+	color: inherit;
 }
 
 .md-mathjax-midline {
